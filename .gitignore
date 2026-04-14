@@ -1,0 +1,18 @@
+# Dependencies
+frontend/node_modules/
+
+# Build
+frontend/build/
+
+# Backend
+backend/__pycache__/
+backend/*.pyc
+backend/data.json
+
+# Environment
+.env
+venv/
+
+# IDE
+.vscode/
+.idea/
